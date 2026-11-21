@@ -1,0 +1,29 @@
+## Interface: 16001
+## Title: Wendigo Gaming
+## Notes: Guild utilities: Blacklist, kill/death leaderboards, and profession Work Orders.
+## Author: Wendigo Gaming
+## Version: 0.25.0
+## X-Wendigo-Channel: Release
+## SavedVariables: WendigoGamingDB
+
+Core.lua
+Personal.lua
+Suggestions.lua
+Bounties.lua
+Combat.lua
+WorkOrders.lua
+WorkRecipes.lua
+Sync.lua
+PrivateOrders.lua
+Alerts.lua
+LFG.lua
+UI.lua
+Notifications.lua
+Preferences.lua
+PersonalUI.lua
+SuggestionsUI.lua
+BountiesUI.lua
+Options.lua
+WorkOrdersUI.lua
+Dashboard.lua
+Main.lua
