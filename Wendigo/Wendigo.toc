@@ -1,0 +1,46 @@
+## Interface: 16001
+## Title: Wendigo Gaming
+## Notes: Guild utilities for raid teams, attendance, loot, PvP, profession Work Orders, blacklists and bounties.
+## Author: Wendigo Gaming
+## Version: 0.35.5
+## X-Wendigo-Channel: Release
+## SavedVariables: WendigoGamingDB
+
+Core.lua
+Personal.lua
+Suggestions.lua
+Bounties.lua
+Combat.lua
+WorkOrders.lua
+WorkRecipes.lua
+Loot.lua
+RaidSchedules.lua
+PvP.lua
+PvPTracker.lua
+LootRaidActions.lua
+SyncTransport.lua
+Sync.lua
+PrivateOrders.lua
+SyncIndex.lua
+SyncEngine.lua
+Alerts.lua
+LFG.lua
+UI.lua
+BlizzardTheme.lua
+JournalUI.lua
+Notifications.lua
+Preferences.lua
+LootTracking.lua
+LootUI.lua
+RaidScheduleUI.lua
+RaidFrames.lua
+PvPUI.lua
+PersonalUI.lua
+SuggestionsUI.lua
+BountiesUI.lua
+Options.lua
+WorkOrdersUI.lua
+HomeAgenda.lua
+Dashboard.lua
+Main.lua
+Onboarding.lua
